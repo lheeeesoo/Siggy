@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.sqlite*
+*.db
+*.log
+.kis_token.json
+kis_devlp.yaml
+siggy/data/
+model/data/raw/
+.streamlit/secrets.toml
